@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "corruptedcrown",
+	"version": "${version}",
+	"name": "Corrupted Crown",
+	"description": "This is a mod by Jekyll0RHyde for their YouTube SMP!",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/corruptedcrown/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.jekyll0rhyde.corruptedcrown.CorruptedCrown"
+		],
+		"fabric-datagen": [
+			"net.jekyll0rhyde.corruptedcrown.CorruptedCrownDataGenerator"
+		],
+		"client": [
+			"net.jekyll0rhyde.corruptedcrown.CorruptedCrownClient"
+		]
+	},
+	"mixins": [
+		"corruptedcrown.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.2",
+		"minecraft": "~1.21",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
